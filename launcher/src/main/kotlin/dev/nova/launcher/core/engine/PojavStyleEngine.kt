@@ -73,6 +73,7 @@ class PojavStyleEngine(
             _state.value = EngineState.Exited(0) // TODO: gercek cikis kodunu dosyadan oku
             LogBus.i("engine", "Oyun sureci sonlandi")
         }
+        Unit
     }.onFailure {
         _state.value = EngineState.Failed(it.message ?: "launch basarisiz")
         LogBus.e("engine", it.message ?: "launch basarisiz")
