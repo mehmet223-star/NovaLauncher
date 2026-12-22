@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nova-client",
+  "version": "${version}",
+  "name": "Nova Client",
+  "description": "HUD, ClickGUI ve utility modulleri (mobil icin tasarlandi).",
+  "authors": ["Nova"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nova.client.NovaClient"]
+  },
+  "mixins": ["nova.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

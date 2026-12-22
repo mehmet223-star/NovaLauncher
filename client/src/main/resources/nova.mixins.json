@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.nova.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "MouseMixin",
+    "GameRendererMixin",
+    "SimpleOptionAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
